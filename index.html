@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Я проиграла спор. 5 плюсов зимы (с болью в душе) 😑❄️</title>
+  <meta name="description" content="Шуточный лендинг: я проиграла спор и теперь обязана назвать 5 плюсов зимы, которую ненавижу. Мемы, сарказм, снег и примирение с реальностью." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>❄️</text></svg>"> 
+  <style>
+    :root{
+      --bg: #0b0f14;
+      --card: #131a22;
+      --muted: #9bb0c3;
+      --text: #e7eef6;
+      --accent: #9be1ff;
+      --accent-2:#ffd7f2;
+      --pink: #ff8fb1;
+      --green:#b8ffcb;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font:16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Inter, "Noto Sans", Arial, sans-serif;
+      color:var(--text);
+      background:radial-gradient(1200px 600px at 80% -10%, rgba(155,225,255,.14), transparent 60%),
+                 radial-gradient(900px 500px at 10% 10%, rgba(255,215,242,.10), transparent 60%),
+                 var(--bg);
+      overflow-x:hidden;
+    }
+    a{color:var(--accent)}
+    .container{max-width:1000px;margin:0 auto;padding:24px}
+
+    /* Header */
+    header{
+      display:flex;align-items:center;justify-content:space-between;gap:16px;
+      padding:12px 0 8px 0;
+    }
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,#3a506b,#0b132b);display:grid;place-items:center;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+    .logo span{filter:drop-shadow(0 2px 2px rgba(0,0,0,.5))}
+    .brand h1{font-size:18px;margin:0;letter-spacing:.2px}
+    .tagline{color:var(--muted);font-size:13px;margin-top:2px}
+
+    /* Hero */
+    .hero{margin-top:28px;display:grid;gap:18px}
+    .hero h2{font-size:40px;line-height:1.15;margin:0}
+    .hero p{color:var(--muted);max-width:70ch;margin:0}
+    .badge{display:inline-block;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);padding:6px 10px;border-radius:999px;font-size:13px;backdrop-filter:blur(6px)}
+
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+    .btn{appearance:none;border:none;cursor:pointer;padding:12px 16px;border-radius:14px;font-weight:600}
+    .btn-primary{background:linear-gradient(180deg,#6bd3ff,#4aa3d1);color:#002438;box-shadow:0 8px 24px rgba(107,211,255,.25)}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,.16);color:var(--text)}
+
+    /* Cards / sections */
+    .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:16px;margin-top:22px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.02));
+          border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+    .card h3{margin:0 0 8px 0}
+    .muted{color:var(--muted)}
+
+    /* Meme blocks */
+    .meme{position:relative;border-radius:16px;overflow:hidden;background:#0f141b;border:1px solid rgba(255,255,255,.08)}
+    .meme img{display:block;width:100%;height:auto}
+    .meme .caption{position:absolute;left:8px;right:8px;bottom:8px;background:rgba(0,0,0,.45);padding:8px 10px;border-radius:10px;font-weight:700}
+
+    /* List of 5 pros */
+    ol.pros{margin:0;padding-left:22px}
+    ol.pros li{margin:10px 0;padding-left:4px}
+    ol.pros li .tag{font-size:12px;padding:2px 7px;border-radius:999px;border:1px solid rgba(255,255,255,.16);margin-left:6px;color:var(--accent)}
+
+    /* Snow */
+    .snowflake{position:fixed;top:-10px;filter:drop-shadow(0 2px 6px rgba(255,255,255,.4));user-select:none;pointer-events:none;opacity:.85}
+    @keyframes fall {to {transform:translateY(110vh) rotate(360deg)}}
+
+    /* Footer */
+    footer{margin:36px 0 24px;color:var(--muted);text-align:center}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .grid{grid-template-columns:1fr}
+      .hero h2{font-size:32px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo"><span>❄️</span></div>
+        <div>
+          <h1>Зима: 5 плюсов (мне очень больно это писать)</h1>
+          <div class="tagline">Я проиграла спор. Теперь — объективность™ и лёгкая самоирония.</div>
+        </div>
+      </div>
+      <div class="badge" aria-label="статус">99% сарказма · 1% примирения</div>
+    </header>
+
+    <section class="hero">
+      <h2>Я ненавижу зиму. Но правила есть правила.</h2>
+      <p>По условиям спора я должна найти <strong>пять</strong> плюсов этой холодной вселенной. Ниже — официальная капитуляция с мемами и попыткой быть взрослой.</p>
+      <div class="actions">
+        <button class="btn btn-primary" id="randomBtn">Показать случайный плюс</button>
+        <button class="btn btn-ghost" id="toggleSnow">Выключить снег (если надоело)</button>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h3>Пять плюсов зимы (да, их целых пять)</h3>
+        <p class="muted">Это раздел, где я максимально честно признаю очевидное. <em>Вздох.</em></p>
+
+        <ol class="pros" id="prosList">
+          <li data-index="1"><span class="text">Я ебанутая, поэтому есть возможность ходить в купель в -25.</span> <span class="tag">неожиданно</span></li>
+          <li data-index="2"><span class="text">Зимой я более продуктивна</span> <span class="tag">ладно...</span></li>
+          <li data-index="3"><span class="text">Зимой мой день рождения, хоть я его и не праздную</span> <span class="tag">так и быть</span></li>
+          <li data-index="4"><span class="text">Зимой я могу покататься на сноуборде (но не делаю этого, потому что у меня осталось 25% от левого мениска)</span> <span class="tag">окей</span></li>
+          <li data-index="5"><span class="text">Зима - это черная полоса, после которого непременно идет белая. Зимой я вижу свет в конце тоннеля, а вот летом не вижу.</span> <span class="tag">финал</span></li>
+        </ol>
+
+        <p class="muted" style="margin-top:14px">Подсказка: можно кликать по пунктам — они подсветятся. Кнопка сверху покажет случайный пункт.
+        </p>
+      </article>
+
+      <aside class="card">
+        <h3>Справочный мемоцентр</h3>
+        <p class="muted">Здесь я докладываю о своём поражении обществу. Замени картинки на свои гифки/мемы (папка <code>memes/</code>) или ссылки.</p>
+
+        <div class="meme" style="margin-bottom:12px">
+          <img src="memes/sad-cat.gif" alt="Грустный кот смотрит на снег" onerror="this.src='data:image/svg+xml;utf8,            <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 360'>              <rect width='100%' height='100%' fill='%23131a22'/>              <text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%239bb0c3' font-family='sans-serif' font-size='20'>                Здесь мог быть ваш мем (sad-cat.gif)              </text>            </svg>'">
+          <div class="caption">«Я: зима — худшее. Также я: <em>ищу плюсы и делаю лендинг</em>»</div>
+        </div>
+
+        <div class="meme">
+          <img src="memes/penguin-dance.gif" alt="Пингвин танцует в сугробе" onerror="this.src='data:image/svg+xml;utf8,            <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 360'>              <rect width='100%' height='100%' fill='%23131a22'/>              <text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%239bb0c3' font-family='sans-serif' font-size='20'>                Здесь мог быть ваш мем (penguin-dance.gif)              </text>            </svg>'">
+          <div class="caption">Научно доказано: +5 к терпению, если пингвин танцует.</div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="card" style="margin-top:16px">
+      <h3>Официальное заявление</h3>
+      <p>Я, нижеподписавшаяся, признаю поражение в споре о зиме. Торжественно публикую пять плюсов, якобы делающих эту стихию <em>терпимой</em>. Если вы видите здесь снег — это не слёзы браузера, это анимация. Впрочем, отличить сложно.</p>
+      <p class="muted">P.S. Если этот сайт открылся — спор точно проигран.</p>
+    </section>
+
+    <footer>
+      Сделано скрепя сердце • © <span id="year"></span> • <a href="#" id="share">Поделиться позором</a>
+    </footer>
+  </div>
+
+  <script>
+    // Год в подвале
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Поделиться (Web Share API, если доступен)
+    document.getElementById('share').addEventListener('click', function(e){
+      e.preventDefault();
+      const shareData = {
+        title: 'Я проиграла спор. 5 плюсов зимы',
+        text: 'Приходите смотреть, как я нахожу хорошее в холоде. Да, я серьёзно.',
+        url: location.href
+      };
+      if (navigator.share) navigator.share(shareData).catch(()=>{});
+      else prompt('Скопируйте ссылку на этот шедевр:', location.href);
+    });
+
+    // Случайный плюс + подсветка
+    const list = document.getElementById('prosList');
+    const items = Array.from(list.querySelectorAll('li'));
+    function flash(el){
+      el.style.outline = '2px solid var(--accent)';
+      el.style.background = 'rgba(155,225,255,.06)';
+      setTimeout(()=>{ el.style.outline='none'; el.style.background='transparent'; }, 900);
+    }
+    document.getElementById('randomBtn').addEventListener('click', ()=>{
+      const i = Math.floor(Math.random()*items.length);
+      items[i].scrollIntoView({behavior:'smooth', block:'center'});
+      flash(items[i]);
+    });
+    items.forEach(li=>li.addEventListener('click', ()=>flash(li)));
+
+    // Снег 🧊: простая генерация снежинок
+    let snowEnabled = true;
+    const snowNodes = new Set();
+    function spawnSnowflake(){
+      if(!snowEnabled) return;
+      const s = document.createElement('div');
+      s.className = 'snowflake';
+      s.textContent = Math.random() > .7 ? '❄️' : (Math.random() > .5 ? '✻' : '❅');
+      const size = 12 + Math.random()*18; // 12–30px
+      s.style.left = Math.random()*100 + 'vw';
+      s.style.fontSize = size + 'px';
+      const dur = 6 + Math.random()*8; // 6–14s
+      s.style.animation = `fall ${dur}s linear`; 
+      document.body.appendChild(s);
+      snowNodes.add(s);
+      setTimeout(()=>{ s.remove(); snowNodes.delete(s); }, dur*1000);
+    }
+    const snowTimer = setInterval(spawnSnowflake, 200);
+    for(let i=0;i<30;i++) spawnSnowflake();
+
+    document.getElementById('toggleSnow').addEventListener('click', function(){
+      snowEnabled = !snowEnabled;
+      this.textContent = snowEnabled ? 'Выключить снег (если надоело)' : 'Включить снег обратно';
+      if(!snowEnabled){
+        snowNodes.forEach(n=>n.remove()); snowNodes.clear();
+      } else {
+        for(let i=0;i<20;i++) spawnSnowflake();
+      }
+    });
+
+    // Маленький пасхальный момент: если зажать Alt и нажимать кнопку, будут появляться конфетти-снежинки
+    document.getElementById('randomBtn').addEventListener('mousedown', (e)=>{
+      if(e.altKey){
+        for(let i=0;i<10;i++) spawnSnowflake();
+      }
+    });
+  </script>
+
+  <!--
+  =============================
+   КАК ИСПОЛЬЗОВАТЬ ЭТОТ ФАЙЛ
+  =============================
+  1) Замени 5 пунктов в списке <ol id="prosList"> на свои. Не меняй разметку — только текст внутри <span class="text">…</span>.
+  2) Положи свои гифки/картинки в папку memes/ рядом с index.html (или вставь прямые ссылки в src).
+  3) Проверь локально: дважды кликни по index.html.
+  4) Публикация на GitHub Pages: создай репозиторий, добавь этот файл (и папку memes, если нужна), включи Pages → Deploy from branch → /root, и открой выданный URL.
+  5) Если хочешь, переименуй тайтл и подзаголовок — атмосфера поражения приветствуется.
+  -->
+</body>
+</html>
